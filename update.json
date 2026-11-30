@@ -1,9 +1,10 @@
 ﻿{
-    "version":  "1.8.27",
+    "version":  "1.8.29",
     "downloadUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/latest",
-    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.27/pkg_v1.8.27.exe",
+    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.29/pkg_v1.8.29.exe",
     "changes":  [
-                    "Mausrad scrollt den Viewer wieder,Header/Footer-Schwärzung für KI eingefroren"
+                    "Anmeldung: beim ersten Start wird ein eigenes Passwort festgelegt",
+                    "Innerer Schutz der Programmdateien verbessert"
                 ]
 }
 
