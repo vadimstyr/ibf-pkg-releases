@@ -1,11 +1,12 @@
 ﻿{
-    "version":  "1.8.31",
+    "version":  "1.8.32",
     "downloadUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/latest",
-    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.31/pkg_v1.8.31.exe",
+    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.32/pkg_v1.8.32.exe",
     "changes":  [
                     "Markieren auf vielen Seiten läuft deutlich schneller",
                     "Kein Warten mehr nach jedem Schritt bei großen Dokumenten",
-                    "Der Knopf KI erscheint erst, wenn die KI in den Einstellungen eingeschaltet ist"
+                    "Der Knopf KI erscheint erst, wenn die KI in den Einstellungen eingeschaltet ist",
+                    "Korrektur zu 1.8.31: Absturz beim einzelnen Markieren behoben"
                 ]
 }
 
