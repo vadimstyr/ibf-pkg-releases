@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "1.8.30",
+    "version":  "1.8.31",
     "downloadUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/latest",
-    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.30/pkg_v1.8.30.exe",
+    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.31/pkg_v1.8.31.exe",
     "changes":  [
-                    "Neues Menü zum Markieren: einzeln (Taste W) oder auf allen Seiten (Taste Q)",
-                    "Abbrechen mit Rechtsklick oder Esc, Erklärung beim Darüberfahren mit der Maus",
-                    "Blättern: Zurück und Weiter mit gut lesbarer Taste"
+                    "Markieren auf vielen Seiten läuft deutlich schneller",
+                    "Kein Warten mehr nach jedem Schritt bei großen Dokumenten",
+                    "Der Knopf KI erscheint erst, wenn die KI in den Einstellungen eingeschaltet ist"
                 ]
 }
 
