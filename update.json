@@ -1,10 +1,11 @@
 ﻿{
-    "version":  "1.8.29",
+    "version":  "1.8.30",
     "downloadUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/latest",
-    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.29/pkg_v1.8.29.exe",
+    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.30/pkg_v1.8.30.exe",
     "changes":  [
-                    "Anmeldung: beim ersten Start wird ein eigenes Passwort festgelegt",
-                    "Innerer Schutz der Programmdateien verbessert"
+                    "Neues Menü zum Markieren: einzeln (Taste W) oder auf allen Seiten (Taste Q)",
+                    "Abbrechen mit Rechtsklick oder Esc, Erklärung beim Darüberfahren mit der Maus",
+                    "Blättern: Zurück und Weiter mit gut lesbarer Taste"
                 ]
 }
 
