@@ -1,11 +1,11 @@
-﻿{
-    "version":  "1.8.33",
-    "downloadUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/latest",
-    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.33/pkg_v1.8.33.exe",
-    "changes":  [
-                    "Neues Aussehen in den Firmenfarben mit klarerer Werkzeugleiste und neuem Startbildschirm",
-                    "EinfÃ¼hrungs-Tour beim ersten Start, Hilfe mit Suche Ã¼ber den Knopf Hilfe oder F1",
-                    "Scharfe Darstellung auf Bildschirmen mit Windows-VergrÃ¶ÃŸerung (z. B. 125 %)"
-                ]
+{
+  "version": "1.8.33",
+  "downloadUrl": "https://github.com/vadimstyr/ibf-pkg-releases/releases/latest",
+  "installerUrl": "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.33/pkg_v1.8.33.exe",
+  "changes": [
+    "Neues Aussehen in den Firmenfarben mit klarerer Werkzeugleiste und neuem Startbildschirm",
+    "Einführungs-Tour beim ersten Start, Hilfe mit Suche über den Knopf Hilfe oder F1",
+    "Scharfe Darstellung auf Bildschirmen mit Windows-Vergrößerung (z. B. 125 %)"
+  ]
 }
 
