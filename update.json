@@ -1,10 +1,11 @@
 ﻿{
-    "version":  "1.8.35",
+    "version":  "1.8.36",
     "downloadUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/latest",
-    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.35/pkg_v1.8.35.exe",
+    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.36/pkg_v1.8.36.exe",
     "changes":  [
-                    "Neue Versionen erscheinen als Hinweis unten rechts",
-                    "Einstellungen gehen nicht mehr unbemerkt verloren"
+                    "Speichern legt immer das markierte Ergebnis ab, auch wenn gerade das Original angezeigt wird",
+                    "Neue Markierungen in der Ansicht Original behalten die bisherigen",
+                    "Versionsverlauf und Rückgängig arbeiten zuverlässiger"
                 ]
 }
 
