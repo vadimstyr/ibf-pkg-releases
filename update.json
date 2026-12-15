@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "1.8.36",
+    "version":  "1.8.37",
     "downloadUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/latest",
-    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.36/pkg_v1.8.36.exe",
+    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.37/pkg_v1.8.37.exe",
     "changes":  [
-                    "Speichern legt immer das markierte Ergebnis ab, auch wenn gerade das Original angezeigt wird",
-                    "Neue Markierungen in der Ansicht Original behalten die bisherigen",
-                    "Versionsverlauf und Rückgängig arbeiten zuverlässiger"
+                    "Die Suche findet auch senkrecht geschriebene und gesperrte Wörter",
+                    "Rechtsklick und Esc brechen ein versehentliches Markieren ab",
+                    "Die Meldung nach der Suche lässt sich wieder mit OK schließen"
                 ]
 }
 
