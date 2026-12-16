@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "1.8.39",
+    "version":  "1.8.40",
     "downloadUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/latest",
-    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.39/pkg_v1.8.39.exe",
+    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.40/pkg_v1.8.40.exe",
     "changes":  [
-                    "Neu unten links: „Nach Updates suchen“ prüft sofort auf eine neue Version",
-                    "Nach einem Update zeigt das Programm einmal, was neu ist",
-                    "In der Hilfe steht jederzeit, was diese Version neu hat"
+                    "Die Knöpfe oben werden auch in schmalen Fenstern nicht mehr abgeschnitten",
+                    "Einstellungen aufgeräumt: Technische Angaben zu Updates sind nicht mehr zu sehen",
+                    "„Update-Dienst prüfen“ in den Einstellungen antwortet jetzt in einfachen Worten"
                 ]
 }
 
