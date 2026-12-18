@@ -1,11 +1,18 @@
 ﻿{
-    "version":  "1.8.40",
+    "version":  "1.8.41",
     "downloadUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/latest",
-    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.40/pkg_v1.8.40.exe",
+    "installerUrl":  "https://github.com/vadimstyr/ibf-pkg-releases/releases/download/v1.8.41/pkg_v1.8.41.exe",
     "changes":  [
-                    "Die Knöpfe oben werden auch in schmalen Fenstern nicht mehr abgeschnitten",
-                    "Einstellungen aufgeräumt: Technische Angaben zu Updates sind nicht mehr zu sehen",
-                    "„Update-Dienst prüfen“ in den Einstellungen antwortet jetzt in einfachen Worten"
-                ]
+                    "Nach dem Schwärzen wird das Ergebnis nachgeprüft: Die grüne Meldung kommt erst, wenn nichts mehr gefunden wird, sonst nennt ein Hinweis die Seiten",
+                    "Auf gedrehten Seiten liegt der Balken richtig: Bisher konnte er dort und auf beschnittenen Seiten neben dem Wort liegen",
+                    "Kein Ergebnis geht mehr unbemerkt verloren: Vor dem Öffnen einer anderen Datei, dem Schließen oder einem Update fragt das Programm nach",
+                    "Ganz geschwärzte Seiten sind wirklich leer: Auch Kommentare, Formularfelder, Links und das Vorschaubild werden entfernt",
+                    "Die Suche findet auch Namen in Anführungszeichen oder am Zeilenende getrennt, und gescannte Seiten werden zuverlässiger gelesen",
+                    "Ein eingetippter Suchbegriff wird jetzt auch gesucht, wenn gespeicherte Keywords aktiv sind",
+                    "Hinweise unten im Fenster nennen, was die Suche nicht lesen kann, etwa Kommentare oder nicht lesbare gescannte Seiten, und ob eine Datei geschützt ist",
+                    "Außerdem: Große Dateien zeigen die erste Seite sofort, und Updates werden vor dem Installieren auf Vollständigkeit geprüft"
+                ],
+    "size":  62059747,
+    "sha256":  "11e7b70d3a289b3ca4f8b0e76f8d3c449881f5fabb987d740af7ba1f9831f1d4"
 }
 
